@@ -15,7 +15,7 @@ type Wire = Record<string, unknown> & { type: string };
 const FIRST_DECISION = 24;
 const REBALANCE_EVERY = 12;
 const TOP_NAMES = 3;
-const TRANCHE = 0.09;
+const TRANCHE = 0.10;
 const STOP = 0.06;
 
 let warmup = 0;
